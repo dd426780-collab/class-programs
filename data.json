@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T21:29+00:00",
+ "updated": "2026-12-14T09:08+00:00",
  "days": 30,
- "window_start": "2026-11-14",
+ "window_start": "2026-11-15",
  "class_repo": "class-programs",
  "scoring": {
   "commit": 1,
@@ -2036,7 +2036,7 @@
    ]
   },
   {
-   "name": "Mahesh C.B",
+   "name": "Mahesh C B",
    "github": "mahigowda0413-cbc",
    "repo": "mahigowda0413-cbc/class-programs",
    "status": "ok",
@@ -2072,8 +2072,8 @@
     0,
     0,
     0,
-    0,
     1,
+    0,
     0,
     0,
     0,
