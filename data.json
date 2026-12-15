@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T16:33+00:00",
+ "updated": "2026-12-15T03:00+00:00",
  "days": 30,
- "window_start": "2026-11-15",
+ "window_start": "2026-11-16",
  "class_repo": "class-programs",
  "scoring": {
   "commit": 1,
@@ -1046,7 +1046,7 @@
    ]
   },
   {
-   "name": "Deekshan c s",
+   "name": "deekshan",
    "github": "deekshancs",
    "repo": "deekshancs/class-programs",
    "status": "ok",
@@ -1085,9 +1085,9 @@
     0,
     0,
     0,
-    0,
     6,
-    12
+    12,
+    0
    ]
   },
   {
