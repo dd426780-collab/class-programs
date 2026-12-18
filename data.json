@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T22:03+00:00",
+ "updated": "2026-12-18T02:37+00:00",
  "days": 30,
- "window_start": "2026-11-18",
+ "window_start": "2026-11-19",
  "class_repo": "class-programs",
  "scoring": {
   "commit": 1,
@@ -902,12 +902,12 @@
     0,
     0,
     0,
-    0,
     6,
     12,
     5,
     8,
-    5
+    5,
+    0
    ]
   },
   {
